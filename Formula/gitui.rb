@@ -16,30 +16,30 @@
 # and the secret HOMEBREW_TAP_TOKEN (PAT with write to that repo) and
 # CI keeps the formula in sync with each release.
 #
-# Replace the `0.3.1` and `__SHA256_*__` placeholders with each
+# Replace the `0.3.2` and `__SHA256_*__` placeholders with each
 # release's actual values (the workflow handles this automatically).
 
 class Gitui < Formula
   desc "Terminal UI for managing GitHub pull requests"
   homepage "https://github.com/thalesbruno/gitui"
-  version "0.3.1"
+  version "0.3.2"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/thalesbruno/gitui/releases/download/v#{version}/gitui-darwin-arm64.tar.gz"
-      sha256 "4d6d52ff9075c41e59fdbea041f19e12c9a8afb94f83c9e3c2382b1b25b64545"
+      sha256 "547fbd365e138789ec3ef47680d2a213b8924afd3de31e193e9877a3d4fbf3aa"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/thalesbruno/gitui/releases/download/v#{version}/gitui-linux-arm64.tar.gz"
-      sha256 "41cd084511e0e7077868e0bef71e8f84a9271cdc0208e6e1baf062e5014f3690"
+      sha256 "dd1732cb8d1e588c81e0bf42b198a709208518e872a1c65046afa19b4eb049eb"
     end
     on_intel do
       url "https://github.com/thalesbruno/gitui/releases/download/v#{version}/gitui-linux-x64.tar.gz"
-      sha256 "01eeff7a0742daa0fa397850400186c976b21f700b88c49501d8f8e44f335f9f"
+      sha256 "3901fdc8d5a25ec56dc435c0ebb25d4402648c44123643be433b4eeced4ed475"
     end
   end
 
